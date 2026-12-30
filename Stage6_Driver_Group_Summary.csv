@@ -1,0 +1,37 @@
+province,target,model,driver_group,Total_Share_Pct
+Bitlis,SPI_12,Random Forest,Precipitation,42.01
+Bitlis,SPI_12,Random Forest,Temperature,41.5
+Bitlis,SPI_12,Random Forest,Relative Humidity,16.49
+Bitlis,SPI_12,XGBoost,Precipitation,52.97
+Bitlis,SPI_12,XGBoost,Temperature,32.43
+Bitlis,SPI_12,XGBoost,Relative Humidity,14.6
+Bitlis,SPI_3,Random Forest,Temperature,45.9
+Bitlis,SPI_3,Random Forest,Precipitation,38.73
+Bitlis,SPI_3,Random Forest,Relative Humidity,15.37
+Bitlis,SPI_3,XGBoost,Precipitation,56.46
+Bitlis,SPI_3,XGBoost,Temperature,34.77
+Bitlis,SPI_3,XGBoost,Relative Humidity,8.77
+Hakkari,SPI_12,Random Forest,Temperature,40.84
+Hakkari,SPI_12,Random Forest,Precipitation,35.06
+Hakkari,SPI_12,Random Forest,Relative Humidity,24.1
+Hakkari,SPI_12,XGBoost,Precipitation,45.65
+Hakkari,SPI_12,XGBoost,Temperature,31.58
+Hakkari,SPI_12,XGBoost,Relative Humidity,22.77
+Hakkari,SPI_3,Random Forest,Temperature,47.5
+Hakkari,SPI_3,Random Forest,Precipitation,35.87
+Hakkari,SPI_3,Random Forest,Relative Humidity,16.64
+Hakkari,SPI_3,XGBoost,Precipitation,55.04
+Hakkari,SPI_3,XGBoost,Temperature,36.68
+Hakkari,SPI_3,XGBoost,Relative Humidity,8.28
+Van,SPI_12,Random Forest,Temperature,44.74
+Van,SPI_12,Random Forest,Precipitation,33.04
+Van,SPI_12,Random Forest,Relative Humidity,22.22
+Van,SPI_12,XGBoost,Precipitation,43.36
+Van,SPI_12,XGBoost,Temperature,36.07
+Van,SPI_12,XGBoost,Relative Humidity,20.56
+Van,SPI_3,Random Forest,Temperature,47.84
+Van,SPI_3,Random Forest,Precipitation,36.52
+Van,SPI_3,Random Forest,Relative Humidity,15.64
+Van,SPI_3,XGBoost,Precipitation,55.48
+Van,SPI_3,XGBoost,Temperature,34.29
+Van,SPI_3,XGBoost,Relative Humidity,10.23
